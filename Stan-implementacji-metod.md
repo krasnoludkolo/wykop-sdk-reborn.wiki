@@ -117,7 +117,7 @@
 |ConversationsList|`conversations_list`|
 |Conversation|`conversation`|
 |SendMessage|`send_message`|
-|DeleteConversation|:x:|
+|DeleteConversation|`delete_conversation`|
 
 ### Profiles
 
