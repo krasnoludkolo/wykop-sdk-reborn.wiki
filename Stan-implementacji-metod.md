@@ -13,27 +13,27 @@
 |||
 |--- |--- |
 |Metoda API|Metoda SDK|
-|Stream|`stream_entries`|
-|Hot|`hot_entries`|
-|Active|:x:|
-|Observed|:x:|
+|Stream|`entries_stream`|
+|Hot|`entries_hot`|
+|Active|`entries_active`|
+|Observed|`entries_observed`|
 |Entry|`entry`|
-|Add|:x:|
-|Edit|:x:|
-|VoteUp|:x:|
-|VoteRemove|:x:|
-|Upvoters|:x:|
-|Delete|:x:|
-|Comment|:x:|
-|CommentAdd|:x:|
-|CommentEdit|:x:|
-|CommentDelete|:x:|
-|CommentVoteUp|:x:|
-|CommentVoteRemove|:x:|
-|ObservedComments|:x:|
-|Favorite|:x:|
-|SurveyVote|:x:|
-|CommentFavorite|:x:|
+|Add|`entry_add`|
+|Edit|`entry_edit`|
+|VoteUp|`entry_vote_up`|
+|VoteRemove|`entry_vote_remove`|
+|Upvoters|`entry_upvoters`|
+|Delete|`entry_delete`|
+|Comment|`comment`|
+|CommentAdd|`comment_add`|
+|CommentEdit|`comment_edit`|
+|CommentDelete|`comment_delete`|
+|CommentVoteUp|`comment_vote_up`|
+|CommentVoteRemove|`comment_vote_remote`|
+|ObservedComments|`comment_observed`|
+|Favorite|`entry_favorite_toggle`|
+|SurveyVote|`entry_survey_vote`|
+|CommentFavorite|`comment_favorite_toggle`|
 
 ### Hits
 
