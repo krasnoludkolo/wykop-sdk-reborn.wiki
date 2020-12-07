@@ -12,6 +12,8 @@ Wszystkie przykłady zakładają:
 
 ## Pobranie listy autorów ostatnich wpisów w gorących
 ```python
+from wykop import WykopAPI
+
 api = WykopAPI(key, secret, output='clear')
 hots = api.entries_hot(period=6,page=1)
 for h in hots['data']:
