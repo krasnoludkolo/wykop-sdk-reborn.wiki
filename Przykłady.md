@@ -1,5 +1,5 @@
 # Spis treści
-* [Załozenia](#Załozenia)
+* [Pobranie listy autorów ostatnich wpisów w gorących](#pobranie-listy-autorów-ostatnich-wpisów-w-gorących)
 
 ## Załozenia
 
