@@ -98,16 +98,16 @@
 |||
 |--- |--- |
 |Metoda API|Metoda SDK|
-|Index|`direct_notifications`|
-|Count|`direct_notifications_count`|
-|HashTags|`hashtags_notifications`|
-|HashTagsCount|`hashtags_notifications_count`|
-|Total|`all_notifications`|
+|Index|`notifications_direct`|
+|Count|`notifications_direct_count`|
+|HashTags|`notifications_hashtags_notifications`|
+|HashTagsCount|`notifications_hashtags_count`|
+|Total|`notifications_all`|
 |TotalCount|`all_notifications_count`|
-|ReadAllNotifications|`mark_all_notification_as_read`|
-|ReadDirectedNotifications|`mark_all_direct_notification_as_read`|
-|ReadHashTagsNotifications|`mark_all_hashtag_notification_as_read`|
-|MarkAsRead|`mark_notification_as_read`|
+|ReadAllNotifications|`notification_mark_all_as_read`|
+|ReadDirectedNotifications|`notifications_mark_all_direct_as_read`|
+|ReadHashTagsNotifications|`notifications_mark_all_hashtag_as_read`|
+|MarkAsRead|`notification_mark_as_read`|
 
 ### PM
 
