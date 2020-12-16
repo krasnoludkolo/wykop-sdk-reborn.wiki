@@ -152,7 +152,7 @@
 |--- |--- |
 |Metoda API|Metoda SDK|
 |Links|:x:|
-|Entries|:x:|
+|Entries|`search_entries`|
 |Profiles|:x:|
 
 ### Settings 
