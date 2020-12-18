@@ -151,9 +151,9 @@
 |||
 |--- |--- |
 |Metoda API|Metoda SDK|
-|Links|:x:|
+|Links|`search_links`|
 |Entries|`search_entries`|
-|Profiles|:x:|
+|Profiles|`search_profiles`|
 
 ### Settings 
 
