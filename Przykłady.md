@@ -6,7 +6,7 @@
 Wszystkie przykłady zakładają:
 ```python
     key = 'klucz aplikacji'
-    secret = 'sekret aplikacji`
+    secret = 'sekret aplikacji'
     account_key = 'klucz konta ("Połącznie")' # potrzebny do wykonywania operacja związanych z kontem użytkownika
 ```
 
