@@ -41,10 +41,10 @@
 |--- |--- |
 |Metoda API|Metoda SDK|
 |Popular|`hits_popular`|
-|Day|:x:|
-|Week|:x:|
+|Day|`hits_day`|
+|Week|`hits_week`|
 |Month|`hits_month`|
-|Year|:x:|
+|Year|`hits_year`|
 
 ### Links
 
@@ -80,7 +80,7 @@
 |--- |--- |
 |Metoda API|Metoda SDK|
 |Index|`authenticate`|
-|Connect|:x:|
+|Connect|`wykop_connect_url`, `parse_wykop_connect_response`|
 
 ### Mywykop
 
