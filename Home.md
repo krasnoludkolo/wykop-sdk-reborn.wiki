@@ -7,3 +7,5 @@
 [MultiKeyWykopAPI](https://github.com/krasnoludkolo/wykop-sdk-reborn/wiki/MultiKeyWykopAPI)
 
 [Znane błedy api](https://github.com/krasnoludkolo/wykop-sdk-reborn/wiki/Znane-b%C5%82%C4%99dy-api)
+
+[Obsługa Wykop Connect](https://github.com/krasnoludkolo/wykop-sdk-reborn/wiki/Obs%C5%82uga-Wykop-Connect)
