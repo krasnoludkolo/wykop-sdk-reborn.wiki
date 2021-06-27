@@ -126,7 +126,7 @@
 |Metoda API|Metoda SDK|
 |Index|:x:|
 |Actions|:x:|
-|Added|:x:|
+|Added|`profile_added`|
 |Commented|:x:|
 |Comments|:x:|
 |Published|:x:|
@@ -137,8 +137,8 @@
 |Followers|:x:|
 |Followed|:x:|
 |Badges|:x:|
-|Digged|:x:|
-|Buried|:x:|
+|Digged|`profile_digged`|
+|Buried|`profile_buried`|
 |Rank|:x:|
 |Observe|`observe_profile`|
 |UnObserve|`unobserve_profile`|
