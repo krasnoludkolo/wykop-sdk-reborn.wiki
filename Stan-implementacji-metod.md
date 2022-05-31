@@ -54,7 +54,7 @@
 |Promoted|`links_promoted`|
 |Upcoming|:x:|
 |Observed|:x:|
-|Link|:x:|
+|Link|`link`|
 |VoteUp|:x:|
 |VoteRemove|:x:|
 |VoteDown|:x:|
